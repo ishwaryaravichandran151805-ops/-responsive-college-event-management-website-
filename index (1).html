@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Events | College Event Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#">Campus<span>Events</span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a href="#home">Home</a><a href="#events">Events</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">YOUR CAMPUS, YOUR MOMENT</p>
+      <h1>Make memories.<br><span>Join the moment.</span></h1>
+      <p>Discover exciting events, connect with your campus community, and be part of something unforgettable.</p>
+      <a class="button" href="#events">Explore Events</a>
+    </div>
+  </section>
+  <section class="section" id="events">
+    <div class="section-heading"><p class="eyebrow">WHAT'S HAPPENING</p><h2>Upcoming Events</h2><p>Find your next campus experience.</p></div>
+    <div class="filters">
+      <input id="search" type="search" placeholder="Search events..." aria-label="Search events">
+      <select id="category" aria-label="Filter by category"><option value="all">All categories</option><option>Technical</option><option>Cultural</option><option>Sports</option><option>Workshop</option></select>
+    </div>
+    <div class="event-grid" id="eventGrid"></div>
+  </section>
+  <section class="about section" id="about">
+    <div><p class="eyebrow">ABOUT US</p><h2>Campus life starts here.</h2></div>
+    <p>CampusEvents is a simple platform to explore college programs and register your interest. From technical meets to cultural celebrations, there is something for everyone.</p>
+  </section>
+  <section class="contact section" id="contact">
+    <div class="section-heading"><p class="eyebrow">GET IN TOUCH</p><h2>Have an event to share?</h2><p>Send us your details and our team will get back to you.</p></div>
+    <form id="contactForm"><input required placeholder="Your name" aria-label="Your name"><input required type="email" placeholder="Email address" aria-label="Email address"><textarea required placeholder="Tell us about your event" aria-label="Event details"></textarea><button class="button" type="submit">Send Message</button><p id="formMessage" role="status"></p></form>
+  </section>
+</main>
+<footer><a class="brand" href="#">Campus<span>Events</span></a><p>© 2026 CampusEvents · Made for campus life</p></footer>
+<div class="modal" id="modal" aria-hidden="true"><div class="modal-box"><button class="close" aria-label="Close">×</button><p class="eyebrow">EVENT REGISTRATION</p><h2 id="modalTitle">Register</h2><form id="registerForm"><input required placeholder="Full name" aria-label="Full name"><input required type="email" placeholder="Email address" aria-label="Email address"><button class="button" type="submit">Confirm Registration</button><p id="registerMessage" role="status"></p></form></div></div>
+<script src="script.js"></script>
+</body></html>
